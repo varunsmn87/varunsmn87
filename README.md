@@ -95,7 +95,7 @@ Some themes that I regularly explore are:
 <img width="895" height="1266" alt="IMG_0520" src="https://github.com/user-attachments/assets/f5da8692-f26b-4d9e-9204-62fb33b4e472" />
 
 
-* GitHub: [@varunsmn](https://github.com/varunsmn)
+* GitHub: [@varunsmn87](https://github.com/varunsmn87)
 * Email: [varunsmn@gmail.com](mailto:varunsmn@gmail.com)
 * ORCID: 0000-0001-9114-6141
 * Google Scholar:(https://scholar.google.com/citations?hl=en&user=Uev85YYAAAAJ)
